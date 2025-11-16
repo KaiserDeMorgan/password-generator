@@ -1,0 +1,42 @@
+body 
+{
+    margin: 0;
+    background-color: #1C1C1C;
+}
+
+#hero
+{
+    display: block;
+    margin: 0 auto 0 auto;
+    background-color: #273549;
+    height: 400px;
+    width: 400px;
+    padding: 30px 20px 30px 20px;
+}
+
+button
+{
+    margin: 10px 0;
+    background-color: #10B981;
+    padding: 5px 10px 5px 10px;
+    border-radius: 5px;
+    color: white;
+    border: 1px solid #10B981; 
+}
+
+#password-field
+{
+    display: flex;
+    justify-content: space-around;
+}
+
+.password
+{
+    background-color: #1F2937;
+    color: #10B981;
+    text-align: center;
+    width: 150px;
+    line-height: 25px;
+    border-radius: 5px;
+    padding: 5px;
+}
